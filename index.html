@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariful Islam</title>
+<meta name="description" content="Ariful Islam — Computer Science undergraduate and machine learning researcher (medical imaging, computer vision, AI for cultural heritage). Publications, projects, education and CV.">
+<meta property="og:title" content="Ariful Islam — ML researcher & CSE undergraduate">
+<meta property="og:description" content="Publications, projects, education and CV.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  professional, confident, calm: a page a hiring manager or admissions panel scans in 30 seconds
+   IDEA   a struck coin / museum specimen card: his research catalogues coins, so his portrait is minted
+   PICTURE portrait set in a large milled-edge coin on a soft stone field that bleeds off the right edge
+   COLOUR white ground, near-black ink, soft warm stone #eeeae4 field, muted slate blue #4f6575 accent; night: deep warm grey
+   TYPE   Sofia Sans Condensed 800 display + Instrument Sans text
+   LAYOUT laptop: name, tagline, figures left / coin field right; phone: name, coin, figures, then sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#141110,#f3ece7);--mute:light-dark(#5d5753,#b3a89f);--line:light-dark(#e6e0dc,#2c231f);--panel:light-dark(#f7f3f0,#1b1411);--red:light-dark(#4f6575,#a9bccb);--redink:light-dark(#3f5566,#b5c7d4);--soft:light-dark(#eeeae4,#1d1916);--rimc:light-dark(#8797a3,#6f7f8b);--on:#fff;--gut:max(5vw,16px,calc((100vw - 1240px)/2))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,46px)}
+h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,5.5vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band+.band{border-top:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{padding:0 max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:12px 0}
+.mark{font:800 22px/1 "Sofia Sans Condensed",sans-serif;text-decoration:none;white-space:nowrap}
+.mark span{color:var(--red)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 10px;border-radius:8px;color:var(--mute)}
+.nav a:hover,.nav a:focus-visible{color:var(--ink);background:var(--panel)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid var(--ink);white-space:nowrap;transition:background .15s,color .15s}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--red);border-color:var(--red);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.top .btn{min-height:40px;padding:8px 16px;flex:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:1fr auto;grid-template-areas:"t f" "g f";min-height:min(88svh,780px);border-bottom:1px solid var(--line)}
+.hero .txt{grid-area:t}.field{grid-area:f}
+.hero .txt{padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) 28px var(--gut);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(60px,9vw,118px);line-height:.92}
+.role{font-size:clamp(18px,1.8vw,21px);font-weight:600;margin:0}
+.tag{color:var(--mute);font-size:17px;max-width:56ch;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.figs{grid-area:g;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);padding:22px clamp(20px,4vw,56px) clamp(32px,4vw,52px) var(--gut)}
+.hero .txt>*,.figs{max-width:calc(660px + var(--gut))}.hero .txt>*{max-width:640px}
+.figs b{display:block;font:800 clamp(38px,4vw,52px)/1 "Sofia Sans Condensed",sans-serif;letter-spacing:-.02em}
+.figs span{display:block;font-size:13.5px;color:var(--mute);line-height:1.35;margin-top:6px}
+.field{background:var(--soft);position:relative;overflow:hidden;display:grid;place-items:center;padding:40px 24px}
+.field::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(0,0,0,.022) 22px 23px)}
+.coin{position:relative;width:min(84%,470px);aspect-ratio:1}
+.coin svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rim{transform-origin:50% 50%;animation:turn 90s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.rim{animation:none}html{scroll-behavior:auto}}
+.where{position:absolute;left:24px;bottom:20px;color:var(--mute);font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center}
+.where i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px);align-items:start}
+.sec-h>header p{color:var(--mute);margin-top:14px;max-width:34ch}
+.about p{font-size:18px;max-width:66ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;font-size:14.5px;font-weight:500}
+.chips.sm li{font-size:13.5px;padding:4px 11px}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.pub:first-child{border-top:0;padding-top:0}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.pill.pub-ok{background:var(--red);color:var(--bg)}
+.pill.pub-rev{border:1.5px solid var(--ink)}
+.pub .yr{display:block;color:var(--mute);font-size:14px;margin-top:8px}
+.pub h3{font:600 18.5px/1.4 "Instrument Sans",sans-serif;letter-spacing:0;margin-bottom:6px}
+.meta{color:var(--mute);font-size:15px;margin:0}
+.meta b{color:var(--ink);font-weight:600}
+.doi{display:inline-block;margin-top:8px;font-weight:600;font-size:15px;color:var(--redink);text-decoration:none;overflow-wrap:anywhere}
+.doi:hover{text-decoration:underline}
+.ra{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:28px}
+.ra .meta{margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card .hd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.card p{color:var(--mute);margin:0}
+.card .go{margin-top:auto;align-self:flex-start}
+.st{font-size:13px;font-weight:700;color:var(--redink);white-space:nowrap;padding-top:4px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.job{padding:18px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:4px}
+.job .hd{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.job .when{color:var(--mute);font-size:15px;white-space:nowrap}
+.job ul{margin:8px 0 0;padding-left:20px;color:var(--mute)}
+.job li{margin-bottom:4px}
+.sub{font:700 15px/1.3 "Instrument Sans",sans-serif;color:var(--mute);margin:0 0 6px}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:20px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
+.edu li:first-child{border-top:0;padding-top:0}
+.edu .y{font:800 34px/1 "Sofia Sans Condensed",sans-serif;color:var(--red)}
+.edu .r{font-weight:700;white-space:nowrap;text-align:right}
+.skills{display:grid;gap:18px}
+.skill{display:grid;grid-template-columns:12em minmax(0,1fr);gap:18px;align-items:baseline;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.skill:last-child{border-bottom:0;padding-bottom:0}
+.skill h3{font:600 16px/1.3 "Instrument Sans",sans-serif;letter-spacing:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.three ul{list-style:none;margin:0;padding:0}
+.three li{padding:9px 0;border-top:1px solid var(--line)}
+.three li:first-child{border-top:0;padding-top:0}
+.three h3{margin-bottom:14px}
+.lang{display:flex;justify-content:space-between;gap:12px}
+.lang span{color:var(--mute)}
+.contact{background:var(--soft);color:var(--ink);border-top:0!important}
+.contact h2{font-size:clamp(40px,6vw,76px);max-width:14ch}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact p{font-size:18px;max-width:46ch}
+.contact .btn:hover{background:var(--red);border-color:var(--red);color:var(--bg)}
+.reach{list-style:none;margin:0;padding:0;font-size:17px}
+.reach li{padding:12px 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reach li:first-child{border-top:0}
+.reach span{color:var(--mute)}
+.reach a{font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.reach a:hover{text-decoration:underline}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:980px){.nav{display:none}.top .wrap{justify-content:space-between}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"t" "f" "g";min-height:0}.figs{border-top:0;max-width:none}.field{min-height:420px}.sec-h{grid-template-columns:minmax(0,1fr)}.contact .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.grid2,.cols,.three{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.skill{grid-template-columns:minmax(0,1fr);gap:8px}.edu li{grid-template-columns:4em minmax(0,1fr)}.edu .r{grid-column:2;text-align:left}.pub{grid-template-columns:minmax(0,1fr);gap:8px}.pub .yr{display:inline;margin:0 0 0 10px}}
+@media(max-width:420px){.hero h1{font-size:56px}.field{min-height:340px}}
+@media print{.top,.field,.ctas,.contact .ctas{display:none}.hero{grid-template-columns:1fr;min-height:0}body{font-size:12pt}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#home" id="mark">Ariful Islam<span>.</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn solid" id="topcv" href="#contact">Download CV</a>
+</div></header>
+
+<main id="home">
+<section class="hero">
+  <div class="txt">
+    <h1 id="h-name">Ariful Islam</h1>
+    <p class="role" id="h-role"></p>
+    <p class="tag" id="h-tag"></p>
+    <div class="ctas" id="h-ctas"></div>
+  </div>
+  <div class="figs" id="h-figs"></div>
+  <div class="field" aria-hidden="true">
+    <div class="coin"><svg id="coin" viewBox="0 0 400 400"></svg></div>
+    <div class="where"><i></i><span id="h-loc">Dhaka, Bangladesh</span></div>
+  </div>
+</section>
+
+<section class="band" id="about"><div class="wrap sec-h">
+  <header><h2>About</h2><p id="open-to"></p></header>
+  <div class="about"><div id="about-txt"></div><h3 class="sub" style="margin-top:22px">Research interests</h3><ul class="chips" id="interests"></ul></div>
+</div></section>
+
+<section class="band" id="research"><div class="wrap sec-h">
+  <header><h2>Research &amp; publications</h2><p id="pub-sum"></p></header>
+  <div><div class="ra" id="ra"></div><ol class="pubs" id="pubs"></ol></div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <h2 style="margin-bottom:28px">Projects</h2>
+  <div class="grid2" id="projs"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap cols">
+  <div><h2 style="margin-bottom:20px">Experience</h2><div id="jobs"></div></div>
+  <div><h2 style="margin-bottom:20px">Leadership</h2><div id="lead"></div></div>
+</div></section>
+
+<section class="band" id="education"><div class="wrap sec-h">
+  <header><h2>Education</h2></header>
+  <ul class="edu" id="edu"></ul>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap sec-h">
+  <header><h2>Skills</h2></header>
+  <div class="skills" id="skl"></div>
+</div></section>
+
+<section class="band"><div class="wrap three">
+  <div><h3>Certifications</h3><ul id="certs"></ul></div>
+  <div><h3>Activities &amp; training</h3><ul id="acts"></ul></div>
+  <div><h3>Languages</h3><ul id="langs"></ul></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap grid">
+  <div><h2>Let’s work together</h2><p id="c-open" style="margin-top:18px"></p><div class="ctas" id="c-ctas" style="margin-top:22px"></div></div>
+  <ul class="reach" id="reach"></ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span id="f-name">© Ariful Islam</span><span id="f-upd"></span></div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.PORTFOLIO || {};
+const e = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+const ext = (url, label, cls) => url ? `<a class="${cls}" href="${e(url)}" target="_blank" rel="noopener">${e(label)}</a>` : "";
+const pubs = D.publications || [];
+
+document.title = D.name || "Portfolio";
+$("h-name").textContent = D.name || "";
+$("mark").innerHTML = e(D.name) + "<span>.</span>";
+$("h-role").textContent = D.role || "";
+$("h-tag").textContent = D.tagline || "";
+$("h-loc").textContent = D.location || "";
+$("open-to").textContent = D.openTo || "";
+$("c-open").textContent = D.openTo || "";
+
+const cvBtn = (cls, label) => D.cv ? `<a class="btn ${cls}" href="${e(D.cv)}" target="_blank" rel="noopener">${label}</a>` : "";
+if (D.cv) $("topcv").href = D.cv; else $("topcv").style.display = "none";
+$("topcv").target = "_blank";
+const scholar = (D.links || [])[0];
+$("h-ctas").innerHTML = cvBtn("solid", "Download CV") + (scholar ? ext(scholar.url, scholar.label, "btn") : "") + `<a class="btn" href="#contact">Contact</a>`;
+$("c-ctas").innerHTML = cvBtn("solid", "Download CV") + (D.links || []).slice(0, 3).map(l => ext(l.url, l.label, "btn")).join("");
+
+$("h-figs").innerHTML = (D.figures || []).map(f => `<div><b>${e(f.value)}</b><span>${e(f.label)}</span></div>`).join("");
+$("about-txt").innerHTML = (D.about || []).map(p => `<p>${e(p)}</p>`).join("");
+$("interests").innerHTML = (D.interests || []).map(i => `<li>${e(i)}</li>`).join("");
+
+const nPub = pubs.filter(p => p.status === "Published").length;
+$("pub-sum").textContent = `${pubs.length} papers: ${nPub} published, ${pubs.length - nPub} under review. Newest first.`;
+const ra = (D.experience || []).find(x => /research/i.test(x.title));
+if (ra) $("ra").innerHTML = `<h3>${e(ra.title)}</h3><p class="meta">${e(ra.org)} · ${e(ra.when)}</p><p style="margin:0">${(ra.points || []).map(e).join(" ")}</p>`;
+else $("ra").remove();
+$("pubs").innerHTML = pubs.map(p => {
+  const ok = p.status === "Published";
+  return `<li class="pub"><div><span class="pill ${ok ? "pub-ok" : "pub-rev"}">${e(p.status)}</span><span class="yr">${e(p.type)} · ${e(p.year)}</span></div>
+  <div><h3>${e(p.title)}</h3><p class="meta"><b>${e(p.role)}</b> · ${e(p.venue)}</p>${p.link ? `<a class="doi" href="${e(p.link)}" target="_blank" rel="noopener">${e(p.link.replace(/^https?:\/\/(dx\.)?doi\.org\//, "DOI: "))}</a>` : ""}</div></li>`;
+}).join("");
+
+$("projs").innerHTML = (D.projects || []).map(p => `<article class="card"><div class="hd"><h3>${e(p.name)}</h3><span class="st">${e(p.status)}</span></div>
+  <p>${e(p.text)}</p><ul class="chips sm">${(p.tags || []).map(t => `<li>${e(t)}</li>`).join("")}</ul>${ext(p.link, p.linkLabel || "View", "btn go")}</article>`).join("");
+
+$("jobs").innerHTML = (D.experience || []).map(j => `<div class="job"><div class="hd"><h3>${e(j.title)}</h3><span class="when">${e(j.when)}</span></div><p class="meta">${e(j.org)}</p><ul>${(j.points || []).map(x => `<li>${e(x)}</li>`).join("")}</ul></div>`).join("");
+$("lead").innerHTML = (D.leadership || []).map(l => `<div class="job"><h3>${e(l.title)}</h3><p class="meta">${e(l.org)}</p></div>`).join("");
+
+$("edu").innerHTML = (D.education || []).map(x => `<li><span class="y">${e(x.when)}</span><div><h3>${e(x.degree)}</h3><p class="meta">${e(x.school)}</p></div><span class="r">${e(x.result)}</span></li>`).join("");
+$("skl").innerHTML = (D.skills || []).map(s => `<div class="skill"><h3>${e(s.group)}</h3><ul class="chips sm">${s.items.map(i => `<li>${e(i)}</li>`).join("")}</ul></div>`).join("");
+$("certs").innerHTML = (D.certifications || []).map(c => `<li>${e(c)}</li>`).join("");
+$("acts").innerHTML = (D.activities || []).map(c => `<li>${e(c)}</li>`).join("");
+$("langs").innerHTML = (D.languages || []).map(l => `<li class="lang"><b>${e(l.name)}</b><span>${e(l.level)}</span></li>`).join("");
+
+const reach = [["Email", D.email ? `<a href="mailto:${e(D.email)}">${e(D.email)}</a>` : ""],
+  ["Phone", D.showPhone && D.phone ? `<a href="tel:${e(D.phone.replace(/\s/g, ""))}">${e(D.phone)}</a>` : ""],
+  ["Based in", e(D.location)]]
+  .concat((D.links || []).map(l => [e(l.label), `<a href="${e(l.url)}" target="_blank" rel="noopener">View profile ↗</a>`]))
+  .filter(r => r[1]);
+$("reach").innerHTML = reach.map(r => `<li><span>${r[0]}</span>${r[1]}</li>`).join("") + `<li><span>References</span><b>Available on request</b></li>`;
+$("f-name").textContent = `© ${new Date().getFullYear()} ${D.name || ""}`;
+$("f-upd").textContent = D.lastUpdated ? `Last updated ${D.lastUpdated}` : "";
+
+/* minted portrait: milled rim + beaded ring + photo */
+const svg = $("coin"), C = 200;
+let beads = "";
+for (let i = 0; i < 72; i++) { const a = i / 72 * Math.PI * 2; beads += `<circle cx="${(C + 168 * Math.cos(a)).toFixed(1)}" cy="${(C + 168 * Math.sin(a)).toFixed(1)}" r="3.4"/>`; }
+let mill = "";
+for (let i = 0; i < 180; i++) { const a = i / 180 * Math.PI * 2, c = Math.cos(a), s = Math.sin(a); mill += `M${(C + 186 * c).toFixed(1)} ${(C + 186 * s).toFixed(1)}L${(C + 197 * c).toFixed(1)} ${(C + 197 * s).toFixed(1)}`; }
+svg.innerHTML = `<defs><clipPath id="face"><circle cx="200" cy="200" r="156"/></clipPath>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4ded7"/></linearGradient></defs>
+<ellipse cx="210" cy="392" rx="140" ry="10" fill="rgba(0,0,0,.08)"/>
+<circle cx="200" cy="200" r="198" fill="url(#metal)"/>
+<g class="rim"><path d="${mill}" stroke="var(--rimc)" stroke-opacity=".45" stroke-width="2"/><g fill="var(--rimc)" fill-opacity=".55">${beads}</g></g>
+<circle cx="200" cy="200" r="160" fill="#e8e6e4" stroke="#4f6575" stroke-opacity=".7" stroke-width="2.5"/>
+<image href="${e(D.photo)}" x="40" y="40" width="320" height="320" clip-path="url(#face)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="200" cy="200" r="198" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="2"/>`;
+}
+</script>
+</body>
+</html>
