@@ -35,7 +35,7 @@ window.PORTFOLIO = {
     { value: "3.94", label: "CGPA in BSc CSE (IUBAT)" },
     { value: "3",    label: "papers published, incl. 2 in Elsevier Q1" },
     { value: "2",    label: "first-author papers under review" },
-    { value: "4",    label: "software & ML projects completed" }
+    { value: "lastUpdated",    label: "software & ML projects completed" }
   ],
 
   about: [
@@ -86,7 +86,28 @@ window.PORTFOLIO = {
     }
   ],
 
-  projects: [
+    projects: [
+    {
+      name: "Lumina — AI learning management system",
+      status: "Live",
+      text: "Team-built AI LMS with a course-grounded RAG tutor that cites its sources, AI quiz generation, adaptive learning paths, gamification and analytics for students, instructors and admins.",
+      tags: ["Next.js 16", "React 19", "TypeScript", "Prisma", "PostgreSQL", "Gemini API"],
+      link: "https://lumina-ai-lms.vercel.app", linkLabel: "Open live demo"
+    },
+    {
+      name: "StudentHub — student management system",
+      status: "Live",
+      text: "Admin and student portals with batch attendance, department analytics, at-risk alerts and CSV export. Role-based authentication, hashed passwords and CSRF protection; Dockerised.",
+      tags: ["ASP.NET Core 8 MVC", "C#", "Docker", "Bootstrap 5"],
+      link: "https://studenthub-ariful.onrender.com", linkLabel: "Open live demo"
+    },
+    {
+      name: "IronPulse — gym management system",
+      status: "Live",
+      text: "Class booking with live seat availability, capacity and per-member limits enforced in database transactions, and a staff dashboard with occupancy KPIs. 11 automated tests.",
+      tags: ["Python", "Django", "Bootstrap 5", "SQLite"],
+      link: "https://ariful21m.pythonanywhere.com", linkLabel: "Open live demo"
+    },
     {
       name: "Heart Disease Expert System",
       status: "Deployed",
@@ -94,30 +115,8 @@ window.PORTFOLIO = {
       tags: ["Python", "Scikit-learn", "Hugging Face"],
       link: "https://huggingface.co/spaces/Islamarif/Heart_Disease_Expert_System",
       linkLabel: "Open live app"
-    },
-    {
-      name: "Lumina — AI-based learning management system",
-      status: "Completed",
-      text: "An AI-driven LMS for software engineering courses with a course-grounded RAG tutor, adaptive learning paths, gamification and learning analytics.",
-      tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "Prisma", "SQLite", "Gemini API"],
-      link: "", linkLabel: ""
-    },
-    {
-      name: "Student Management System",
-      status: "Completed",
-      text: "An ASP.NET Core MVC application that replaces manual registers with digital batch-processing workflows, with strict Admin / Student role-based access control.",
-      tags: ["ASP.NET Core MVC", "C#", ".NET", "SQL"],
-      link: "", linkLabel: ""
-    },
-    {
-      name: "Data analytics & ML case studies",
-      status: "Completed",
-      text: "Predictive modelling for agriculture, rental duration forecasting, NYC school test analysis, Netflix EDA and a student mental health SQL analysis.",
-      tags: ["Pandas", "Scikit-learn", "SQL", "Matplotlib"],
-      link: "", linkLabel: ""
     }
   ],
-
   experience: [
     {
       title: "Undergraduate Research Assistant",
