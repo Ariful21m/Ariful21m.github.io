@@ -232,8 +232,8 @@ $("h-figs").innerHTML = (D.figures || []).map(f => `<div><b>${e(f.value)}</b><sp
 $("about-txt").innerHTML = (D.about || []).map(p => `<p>${e(p)}</p>`).join("");
 $("interests").innerHTML = (D.interests || []).map(i => `<li>${e(i)}</li>`).join("");
 
-const nPub = pubs.filter(p => p.status === "Published").length;
-$("pub-sum").textContent = `${pubs.length} papers: ${nPub} published, ${pubs.length - nPub} under review. Newest first.`;
+const nAcc = pubs.filter(p => p.status === "Accepted").length;
+$("pub-sum").textContent = `${pubs.length} papers: ${nPub} published${nAcc ? `, ${nAcc} accepted` : ""}, ${pubs.length - nPub - nAcc} under review. Newest first.`;
 const ra = (D.experience || []).find(x => /research/i.test(x.title));
 if (ra) $("ra").innerHTML = `<h3>${e(ra.title)}</h3><p class="meta">${e(ra.org)} · ${e(ra.when)}</p><p style="margin:0">${(ra.points || []).map(e).join(" ")}</p>`;
 else $("ra").remove();
