@@ -34,14 +34,14 @@ window.PORTFOLIO = {
   figures: [
     { value: "3.94", label: "CGPA in BSc CSE (IUBAT)" },
     { value: "3",    label: "papers published, incl. 2 in Elsevier Q1" },
-    { value: "2",    label: "first-author papers under review" },
-    { value: "lastUpdated",    label: "software & ML projects completed" }
+    { value: "1",    label: "IEEE conference paper accepted (ICECE 2026)" },
+    { value: "3",    label: "live full-stack web apps" }
   ],
 
   about: [
     "I am a final-year BSc student in Computer Science and Engineering at IUBAT (expected January 2027, CGPA 3.94) and an undergraduate research assistant in the Department of CSE.",
     "My research covers the reliability of medical imaging models — how segmentation networks lose accuracy, calibration and attribution stability under image corruption — multimodal AI that combines MRI with clinical data, and machine-learning-ready datasets of ancient and medieval coinage from Bengal and North-East India.",
-    "Alongside research I build production-style web applications with Next.js, React, TypeScript and ASP.NET Core, including an AI learning platform with a retrieval-augmented tutor."
+    "Alongside research I build and deploy full-stack web applications with Next.js, ASP.NET Core and Django, including an AI learning platform with a retrieval-augmented tutor. All three are live."
   ],
 
   interests: [
@@ -54,8 +54,13 @@ window.PORTFOLIO = {
     "Retrieval-augmented generation (RAG)"
   ],
 
-  // status: "Published" or "Under review"
+  // status: "Published", "Accepted" or "Under review"
   publications: [
+    {
+      title: "Explanation Stability Index (XSI): A Mask-Free Reliability Metric for Saliency Explanations in Medical Image Classification",
+      venue: "ICECE 2026, BUET, Dhaka (IEEE)",
+      type: "Conference", role: "Co-author", status: "Accepted", year: "2026", link: ""
+    },
     {
       title: "Failing Confidently: Corruption-Specific Degradation of Accuracy, Calibration, and Attribution Stability in Brain Tumour Segmentation Networks",
       venue: "Computerized Medical Imaging and Graphics (Elsevier, SCIE / Scopus Q1, IF 5.5)",
@@ -86,7 +91,7 @@ window.PORTFOLIO = {
     }
   ],
 
-    projects: [
+  projects: [
     {
       name: "Lumina — AI learning management system",
       status: "Live",
@@ -117,6 +122,7 @@ window.PORTFOLIO = {
       linkLabel: "Open live app"
     }
   ],
+
   experience: [
     {
       title: "Undergraduate Research Assistant",
@@ -153,9 +159,9 @@ window.PORTFOLIO = {
   skills: [
     { group: "Machine learning & AI", items: ["Deep learning", "Computer vision", "PyTorch", "TensorFlow", "Scikit-learn", "CNN / RNN / GANs", "Model calibration & attribution", "RAG systems"] },
     { group: "Programming", items: ["Python", "C", "C++", "C#", "TypeScript", "JavaScript", "PHP", "SQL", "HTML", "CSS"] },
-    { group: "Web & frameworks", items: ["Next.js 16", "React 19", "Tailwind CSS v4", "ASP.NET Core MVC (.NET 6/7/8)", "Prisma", "Bootstrap 5"] },
-    { group: "Data & databases", items: ["Pandas", "NumPy", "Matplotlib", "SQLite", "Relational databases", "Data structures & algorithms"] },
-    { group: "Tools", items: ["Git", "Jupyter", "Visual Studio 2022", "Hugging Face Hub", "Google Gemini API", "MS Office"] }
+    { group: "Web & frameworks", items: ["Next.js 16", "React 19", "Tailwind CSS v4", "ASP.NET Core MVC (.NET 6/7/8)", "Django", "Prisma", "Bootstrap 5"] },
+    { group: "Data & databases", items: ["Pandas", "NumPy", "Matplotlib", "SQLite", "PostgreSQL", "Relational databases", "Data structures & algorithms"] },
+    { group: "Tools", items: ["Git", "GitHub", "Docker", "Vercel", "Jupyter", "Visual Studio 2022", "Hugging Face Hub", "Google Gemini API", "MS Office"] }
   ],
 
   certifications: [
