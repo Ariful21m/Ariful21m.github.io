@@ -24,6 +24,7 @@ window.PORTFOLIO = {
 
   links: [
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=C03B80IAAAAJ&hl=en" },
+    { label: "ORCID", url: "https://orcid.org/0009-0003-0981-9522" },
     { label: "ResearchGate",   url: "https://www.researchgate.net/profile/Ariful-Islam-213/research" },
     { label: "LinkedIn",       url: "https://linkedin.com/in/ariful-islam-366660291" },
     { label: "GitHub",         url: "https://github.com/Ariful21m" },
